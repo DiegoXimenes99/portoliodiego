@@ -40,7 +40,7 @@ export const perfil = {
 
   // Notas escritas à mão em volta da foto (até 6; ordem: topo-esq, topo-dir,
   // meio-esq, meio-dir, base-esq, base-dir). Curtas ficam melhores.
-  fotoNotas: ['criativo', 'detalhista', 'autodidata', '15 anos de Ps', 'rápido'],
+  fotoNotas: ['criativo', 'detalhista', 'autodidata', '15 anos de Ps', 'sempre aprendendo'],
 
   sobre: [
     'Abri o Photoshop pela primeira vez há 15 anos e nunca mais fechei. Sem curso: aprendi fazendo — em freelas, por hobby, para amigos e para o meu próprio canal.',
