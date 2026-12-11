@@ -1,0 +1,48 @@
+.marquee {
+  overflow: hidden;
+}
+
+.marquee__faixa {
+  background: var(--azul);
+  color: var(--branco);
+  padding: 18px 0;
+  overflow: hidden;
+}
+
+.marquee__trilho {
+  display: flex;
+  width: max-content;
+  animation: deslizar 38s linear infinite;
+}
+
+
+.marquee__grupo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.marquee__faixa .marquee__grupo span {
+  font-size: clamp(20px, 2.4vw, 30px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+  padding-right: 32px;
+}
+
+.marquee__faixa i {
+  font-style: normal;
+  color: var(--rosa);
+  padding-left: 32px;
+}
+
+
+
+
+@keyframes deslizar {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee__trilho { animation: none; }
+}

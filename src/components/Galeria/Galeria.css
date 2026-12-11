@@ -1,0 +1,59 @@
+.galeria__total {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.galeria__total strong {
+  font-size: 48px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--rosa);
+}
+
+.galeria__total span {
+  font-family: var(--fonte-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--azul-suave);
+}
+
+/* ---------- Pastas de vidro ---------- */
+.galeria__dica {
+  font-family: var(--fonte-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--azul-suave);
+  margin-bottom: 12px;
+}
+
+.galeria__dica span {
+  color: var(--rosa);
+}
+
+.pastas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px clamp(24px, 4vw, 64px);
+  padding: 8px 0 24px;
+}
+
+/* fonte do site dentro das pastas */
+.pasta-vidro.gf-root {
+  font-family: var(--fonte-titulo);
+}
+
+.pasta-vidro .gf-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--azul);
+}
+
+.pasta-vidro .gf-meta {
+  font-family: var(--fonte-mono);
+  color: var(--rosa);
+}

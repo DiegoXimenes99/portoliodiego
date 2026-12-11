@@ -1,0 +1,74 @@
+.marca {
+  --marca-cor: var(--rosa);
+  position: relative;
+  padding: 0 0.14em;
+  margin: 0 -0.06em;
+  border-radius: 0.12em;
+  background-image: linear-gradient(100deg, var(--marca-cor) 0%, var(--marca-cor) 100%);
+  background-repeat: no-repeat;
+  background-position: 0 60%;
+  background-size: 0% 82%;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition:
+    background-size 0.85s var(--ease),
+    color 0.35s ease 0.3s;
+}
+
+.marca--azul {
+  --marca-cor: var(--azul);
+}
+
+.marca--branco {
+  --marca-cor: var(--branco);
+}
+
+/* Fundo cheio: o texto fica BRANCO quando a marca passa */
+.marca--fundo.marca--on {
+  background-size: 100% 82%;
+  color: var(--branco);
+}
+
+.marca--branco.marca--fundo.marca--on {
+  color: var(--azul);
+}
+
+/* Sublinhado grosso, estilo caneta */
+.marca--sublinhado {
+  background-position: 0 92%;
+}
+
+.marca--sublinhado.marca--on {
+  background-size: 100% 0.22em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marca {
+    transition: none;
+  }
+}
+
+/* ---------- Lente de vidro ----------
+   Em vez de pintar a palavra, coloca uma "lente" de vidro atrás dela:
+   cápsula translúcida com borda de luz e um leve brilho. */
+.marca--vidro {
+  border-radius: 0.28em;
+  padding: 0 0.2em;
+  margin: 0 0.02em;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.12));
+  background-position: 0 50%;
+  transition:
+    background-size 0.85s var(--ease),
+    box-shadow 0.6s ease 0.5s,
+    text-shadow 0.6s ease 0.5s;
+}
+
+.marca--vidro.marca--on {
+  background-size: 100% 100%;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.55);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.55),
+    inset 0 -6px 12px rgba(0, 50, 168, 0.25),
+    0 0 16px rgba(254, 241, 207, 0.3);
+}

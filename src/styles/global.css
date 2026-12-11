@@ -1,0 +1,165 @@
+/* =====================================================================
+   ESTILO GLOBAL — PALETA, TIPOGRAFIA E BASE
+   ---------------------------------------------------------------------
+   Para mudar as cores do site inteiro, mude só as 3 variáveis abaixo.
+   ===================================================================== */
+
+:root {
+  /* ---- PALETA OFICIAL ---- */
+  --rosa: #fc3b7f;
+  --creme: #fef1cf;
+  --azul: #0032a8;
+  --branco: #ffffff; /* usado em letras sobre azul/rosa e no "Batista" */
+
+  /* ---- Variações (derivadas da paleta) ---- */
+  --azul-linha: rgba(0, 50, 168, 0.14);
+  --azul-suave: rgba(0, 50, 168, 0.6);
+  --creme-escuro: #f7e6b8;
+
+  /* ---- Tipografia ---- */
+  --fonte-titulo: 'Inter Tight', system-ui, sans-serif;
+  --fonte-serif: 'Instrument Serif', Georgia, serif;
+  --fonte-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --fonte-mao: 'Caveat', 'Segoe Print', cursive; /* anotações escritas à mão */
+
+  /* ---- Layout ---- */
+  --largura: 1320px;
+  --gutter: clamp(16px, 4vw, 48px);
+  --raio: 6px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+body {
+  background: var(--creme);
+  color: var(--azul);
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--rosa);
+  color: var(--creme);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--rosa);
+  outline-offset: 3px;
+}
+
+/* ---- Utilitários reutilizados pelos componentes ---- */
+
+.container {
+  width: 100%;
+  max-width: var(--largura);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.secao {
+  padding: clamp(72px, 10vw, 140px) 0;
+  border-top: 1px solid var(--azul-linha);
+}
+
+/* Etiqueta estilo "blueprint": [ 02 — TRABALHOS ] */
+.etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--fonte-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--azul-suave);
+}
+
+.etiqueta b {
+  color: var(--rosa);
+  font-weight: 500;
+}
+
+.titulo-secao {
+  font-size: clamp(40px, 7vw, 96px);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  margin-top: 16px;
+}
+
+.titulo-secao em {
+  font-family: var(--fonte-serif);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -0.02em;
+  color: var(--rosa);
+}
+
+.cabecalho-secao {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: clamp(40px, 6vw, 72px);
+}
+
+/* Animação de entrada ao rolar (ativada via JS) */
+.revelar {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+
+.revelar.visivel {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .revelar {
+    opacity: 1;
+    transform: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

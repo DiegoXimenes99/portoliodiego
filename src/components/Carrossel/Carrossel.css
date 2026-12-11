@@ -1,0 +1,93 @@
+/* ---------- Carrossel Warp (3D) ---------- */
+.warp3d {
+  position: relative;
+  margin: 0 calc(var(--gutter) * -1) clamp(48px, 7vw, 96px);
+  overflow: hidden;
+}
+
+.warp3d__palco > div:focus-visible {
+  outline: 2px solid var(--rosa);
+  outline-offset: -2px;
+}
+
+/* No celular o palco fica mais largo que a tela para as cartas
+   ficarem maiores (as laterais saem um pouco da tela). */
+@media (max-width: 680px) {
+  .warp3d__palco {
+    width: 180%;
+    margin-left: -40%;
+  }
+}
+
+.warp3d__info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 0 var(--gutter);
+  margin-top: 8px;
+  text-align: center;
+}
+
+.warp3d__num {
+  font-family: var(--fonte-mono);
+  font-size: 12px;
+  color: var(--azul-suave);
+}
+
+.warp3d__num b {
+  color: var(--rosa);
+  font-weight: 500;
+}
+
+.warp3d__titulo {
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  max-width: 520px;
+}
+
+.warp3d__ampliar {
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.warp3d__dica {
+  font-family: var(--fonte-mono);
+  font-size: 13px;
+  color: var(--azul-suave);
+}
+
+.warp3d__dica code {
+  color: var(--rosa);
+}
+
+.warp3d__ajuda {
+  margin-top: 14px;
+  text-align: center;
+  font-family: var(--fonte-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--azul-suave);
+}
+
+/* bordas esquerda/direita somem suavemente (sem corte seco das cartas
+   laterais nem do efeito de lente) */
+.warp3d__palco {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+}
+
+@media (max-width: 680px) {
+  /* no celular o palco é mais largo que a tela: a máscara vai no pai */
+  .warp3d__palco {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .warp3d {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  }
+}

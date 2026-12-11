@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+Thumbs.db
+*.log
+
+# vídeos originais (pesados) — o site usa as versões leves em public/videos
+artes-principais/**/*.mp4
+artes-principais/**/*.mov
+artes-principais/**/*.webm
+artes-principais/**/*.m4v
+artes-principais/**/*.mkv

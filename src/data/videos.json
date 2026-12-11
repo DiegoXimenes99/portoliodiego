@@ -1,0 +1,50 @@
+[
+  {
+    "id": "motion-graphics/final.mp4",
+    "pasta": "motion-graphics",
+    "nome": "final",
+    "video": "videos/motion-graphics/final.mp4",
+    "capa": "videos/motion-graphics/final.jpg",
+    "capaSegundo": 20,
+    "capaDuotone": true,
+    "duracao": 42,
+    "largura": 1920,
+    "altura": 1080
+  },
+  {
+    "id": "motion-graphics/live_chat.mp4",
+    "pasta": "motion-graphics",
+    "nome": "live_chat",
+    "video": "videos/motion-graphics/live_chat.mp4",
+    "capa": "videos/motion-graphics/live_chat.jpg",
+    "capaSegundo": 8,
+    "capaDuotone": true,
+    "duracao": 42,
+    "largura": 1920,
+    "altura": 1080
+  },
+  {
+    "id": "motion-graphics/live_comeco.mp4",
+    "pasta": "motion-graphics",
+    "nome": "live_comeco",
+    "video": "videos/motion-graphics/live_comeco.mp4",
+    "capa": "videos/motion-graphics/live_comeco.jpg",
+    "capaSegundo": 9,
+    "capaDuotone": true,
+    "duracao": 42,
+    "largura": 1920,
+    "altura": 1080
+  },
+  {
+    "id": "motion-graphics/trocade.mp4",
+    "pasta": "motion-graphics",
+    "nome": "trocade",
+    "video": "videos/motion-graphics/trocade.mp4",
+    "capa": "videos/motion-graphics/trocade.jpg",
+    "capaSegundo": 6,
+    "capaDuotone": true,
+    "duracao": 34,
+    "largura": 1920,
+    "altura": 1080
+  }
+]

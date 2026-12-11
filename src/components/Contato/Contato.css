@@ -1,0 +1,100 @@
+.contato {
+  background: var(--azul);
+  color: var(--branco);
+  padding: clamp(80px, 12vw, 160px) 0 clamp(56px, 8vw, 96px);
+  position: relative;
+  overflow: hidden;
+}
+
+.contato::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(254, 241, 207, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(254, 241, 207, 0.07) 1px, transparent 1px);
+  background-size: 64px 64px;
+  pointer-events: none;
+}
+
+.contato .container {
+  position: relative;
+}
+
+.contato__etiqueta {
+  color: rgba(254, 241, 207, 0.65);
+}
+
+.contato__titulo {
+  margin-top: 24px;
+  font-size: clamp(44px, 8.4vw, 128px);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 0.92;
+}
+
+.contato__titulo em {
+  font-family: var(--fonte-serif);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  color: var(--rosa);
+}
+
+.contato__email {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 56px;
+  font-size: clamp(20px, 3.4vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  border-bottom: 2px solid var(--rosa);
+  padding-bottom: 6px;
+  word-break: break-all;
+  transition: color 0.3s;
+}
+
+.contato__email:hover {
+  color: var(--rosa);
+}
+
+.contato__email span {
+  transition: transform 0.4s var(--ease);
+}
+
+.contato__email:hover span {
+  transform: translate(4px, -4px);
+}
+
+.contato__redes {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin-top: 72px;
+  border-top: 1px solid rgba(254, 241, 207, 0.25);
+}
+
+.contato__redes a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 20px 22px 0;
+  font-size: 18px;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(254, 241, 207, 0.25);
+  transition: color 0.3s, padding 0.4s var(--ease);
+}
+
+.contato__redes li + li a {
+  padding-left: 20px;
+}
+
+.contato__redes a:hover {
+  color: var(--rosa);
+}
+
+@media (max-width: 560px) {
+  .contato__redes li + li a {
+    padding-left: 0;
+  }
+}
