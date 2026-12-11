@@ -35,8 +35,8 @@ export const perfil = {
   // Título da seção Sobre (aceita ==destaque==)
   sobreTitulo: '==3 anos== de YouTube. ==15 anos== de Photoshop.',
 
-  // Sua foto: coloque o arquivo em  public/foto.jpg  (formato em pé, 3:4)
-  foto: 'foto.jpg',
+  // Sua foto: fica em  public/foto.png  (é recortada no formato em pé, 3:4)
+  foto: 'foto.png',
 
   // As 6 notas escritas à mão em volta da foto (ordem: topo-esq, topo-dir,
   // meio-esq, meio-dir, base-esq, base-dir). Curtas ficam melhores.
